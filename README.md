@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sujalkathait93-lab/leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sujalkathait93-lab/leetcode/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/sujalkathait93-lab/leetcode/tree/master/0075-sort-colors) |
+| [0217-contains-duplicate](https://github.com/sujalkathait93-lab/leetcode/tree/master/0217-contains-duplicate) |
 | [0611-valid-triangle-number](https://github.com/sujalkathait93-lab/leetcode/tree/master/0611-valid-triangle-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sujalkathait93-lab/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0881-boats-to-save-people](https://github.com/sujalkathait93-lab/leetcode/tree/master/0881-boats-to-save-people) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/sujalkathait93-lab/leetcode/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/sujalkathait93-lab/leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sujalkathait93-lab/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0217-contains-duplicate](https://github.com/sujalkathait93-lab/leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sujalkathait93-lab/leetcode/tree/master/0283-move-zeroes) |
 | [0611-valid-triangle-number](https://github.com/sujalkathait93-lab/leetcode/tree/master/0611-valid-triangle-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sujalkathait93-lab/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -302,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/sujalkathait93-lab/leetcode/tree/master/0217-contains-duplicate) |
 | [2094-finding-3-digit-even-numbers](https://github.com/sujalkathait93-lab/leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sujalkathait93-lab/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sujalkathait93-lab/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
